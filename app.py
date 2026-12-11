@@ -33,4 +33,4 @@ iframe { border: 0 !important; display: block; }
 </style>
 """)
 
-st.iframe(page, width="stretch", height="content", alt="GeoSteer interactive well placement simulator")
+st.iframe(page, width="stretch", height="content")
