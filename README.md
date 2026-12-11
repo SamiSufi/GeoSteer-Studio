@@ -17,3 +17,6 @@ Run `node test.js`. Tests check reproducibility, completion, finite state, valid
 ## Technical reading
 - Real-Time Automated Geosteering Interpretation Combining Log Interpretation and 3D Horizon Tracking (2024), https://www.mdpi.com/2076-3263/14/3/71
 - Geosteering horizontal wells enhances production in Middle East field, https://www.ogj.com/exploration-development/reserves/article/17236627/geosteering-horizontal-wells-enhances-production-in-middle-east-field (background; site path may redirect)
+
+## Streamlit Community Cloud
+Deploy this repository with branch `main` and entrypoint `app.py` at https://share.streamlit.io/. The Streamlit wrapper embeds the original HTML and JavaScript engine with no separate web host. For local use: `pip install -r requirements.txt` followed by `streamlit run app.py`. Browser fullscreen permissions can differ in an embedded frame; use browser fullscreen if needed.
