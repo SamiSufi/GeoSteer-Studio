@@ -3,8 +3,8 @@
 A browser-only, deterministic 2D geosteering training prototype. No dependencies, accounts, API keys or installation. Open `index.html` with `engine.js` in the same folder. For GitHub Pages, upload the repository files, then select Settings → Pages → Deploy from a branch → main / root. The separate single-file build is also available.
 
 ## Controls
-The workspace opens with a paused 300 m synthetic example. Reset starts at landing; 30s demo runs 100 survey steps at a nominal 300 ms interval (actual duration depends on the browser). Fullscreen hides nonessential export controls.
-Choose a scenario, select manual or model-based copilot mode, and run or single-step. Up increases inclination (shallower), down decreases it, and hold retains the previous inclination. Near-bit view zooms the cross-section. Reveal truth toggles the procedural geological boundaries; truth scoring remains visible for training. CSV and JSON report exports include synthetic measurements and survey stations.
+The workspace opens at landing in the rolling sandstone practice scenario. Reset starts at landing; 30s demo runs 100 survey steps at a nominal 300 ms interval (actual duration depends on the browser). Fullscreen hides nonessential export controls.
+Choose a scenario, select manual or model-based copilot mode, and run or single-step. In manual mode Up and Down adjust the target inclination by one degree, Hold sets the target to the current inclination, and the slider or a click ahead of the bit sets a target. The controller approaches the target under the same dogleg limit, then holds it. The dashed line previews the selected steering path. Practice speed is 1.2 seconds per 10 m step. Near-bit view zooms the cross-section. Reveal truth toggles the procedural geological boundaries; truth scoring remains visible for training. CSV and JSON report exports include synthetic measurements and survey stations.
 
 ## Model and limits
 - Local lateral MD begins at landing; fixed azimuth, 2D minimum-curvature surveys, 10 m steps, 3°/30 m DLS cap, 82–98° inclination command limits.
